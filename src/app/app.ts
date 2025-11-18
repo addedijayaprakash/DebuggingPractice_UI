@@ -46,6 +46,8 @@ ngOnInit(): void {
     }
     this.cdr.detectChanges();
   });
+
+  console.log();
 }
 
 // cleanup

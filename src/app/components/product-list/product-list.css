@@ -1,0 +1,115 @@
+.popup {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.popup-content {
+  background: white;
+  padding: 20px;
+  width: 400px;
+  border-radius: 8px;
+  box-shadow: 0 0 15px rgba(0,0,0,0.2);
+}
+
+/* Align the Add button with the Actions column */
+.action-header {
+  display: flex;
+  justify-content: flex-end;
+  margin-right: 215px; /* adjust until exactly aligned */
+  margin-bottom: 1px;
+}
+.add-btn {
+  width: 190px; /* adjust width to match Edit+Delete */
+  font-size: 16px;
+  padding: 10px 0;
+  border-radius: 8px;
+}
+
+
+
+
+/* Popup background */
+.popup {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.4);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 2000;
+}
+
+/* Popup card */
+.popup-content {
+  background: #ffffff;
+  width: 420px;
+  padding: 25px 30px;
+  border-radius: 12px;
+  box-shadow: 0 10px 35px rgba(0, 0, 0, 0.2);
+  animation: fadeIn 0.2s ease-out;
+}
+
+/* Smooth animation */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: scale(0.95);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+/* Modal title */
+.modal-title {
+  margin-bottom: 20px;
+  font-size: 24px;
+  font-weight: 600;
+  color: #1a1a1a;
+}
+
+/* Form styling */
+.form-group {
+  margin-bottom: 15px;
+}
+
+.form-group label {
+  font-weight: 500;
+  margin-bottom: 5px;
+  display: block;
+  color: #333;
+}
+
+.form-control {
+  width: 100%;
+  padding: 10px;
+  border-radius: 6px;
+  border: 1px solid #c7c7c7;
+  font-size: 15px;
+}
+
+.form-control:focus {
+  border-color: #0062ff;
+  box-shadow: 0 0 5px rgba(0, 98, 255, 0.3);
+  outline: none;
+}
+
+/* Buttons section */
+.modal-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  margin-top: 20px;
+}
+

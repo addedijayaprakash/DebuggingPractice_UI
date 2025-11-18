@@ -1,0 +1,88 @@
+
+<table class="table table-hover table-striped custom-table align-middle">
+  <thead>
+    <tr>
+      <th>Product Id</th>
+      <th>Name</th>
+      <th>Description</th>
+      <th class="text-center">
+        
+        <div class="action-header">
+  <button class="btn btn-success add-btn" (click)="openAddPopup()">
+    + Add Product
+  </button>
+</div>
+
+      </tr>
+  </thead>
+  <tbody>
+    <tr *ngFor="let product of products">
+      <td>{{ product.productId }}</td>
+      <td>{{ product.productName }}</td>
+      <td>{{ product.description }}</td>
+      <td class="text-center">
+
+        <button class="btn btn-primary btn-md me-2 px-4" (click)="editProduct(product.productId)">
+          Edit
+        </button>
+
+        <button class="btn btn-danger btn-md px-4" (click)="deleteProduct(product.productId)">
+          Delete
+        </button>
+
+      </td>
+    </tr>
+  </tbody>
+</table>
+
+
+
+<!-- ADD PRODUCT POPUP -->
+<div class="popup" *ngIf="showAddPopup">
+  <div class="popup-content">
+    
+    <h3 class="modal-title">Add Product</h3>
+
+    <div class="form-group">
+      <label>Product Name</label>
+      <input type="text" class="form-control" [(ngModel)]="newProduct.productName">
+    </div>
+
+    <div class="form-group">
+      <label>Description</label>
+      <input type="text" class="form-control" [(ngModel)]="newProduct.description">
+    </div>
+
+    <div class="modal-actions">
+      <button class="btn btn-success" (click)="addProduct()">Save</button>
+      <button class="btn btn-secondary" (click)="closeAddPopup()">Cancel</button>
+    </div>
+
+  </div>
+</div>
+
+
+
+<!-- EDIT PRODUCT POPUP -->
+<div class="popup" *ngIf="showEditPopup">
+  <div class="popup-content">
+    
+    <h3 class="modal-title">Edit Product</h3>
+
+    <div class="form-group">
+      <label>Product Name</label>
+      <input type="text" class="form-control" [(ngModel)]="selectedProduct.productName">
+    </div>
+
+    <div class="form-group">
+      <label>Description</label>
+      <input type="text" class="form-control" [(ngModel)]="selectedProduct.description">
+    </div>
+
+    <div class="modal-actions">
+      <button class="btn btn-success" (click)="updateProduct()">Update</button>
+      <button class="btn btn-secondary" (click)="closePopup()">Cancel</button>
+    </div>
+
+  </div>
+</div>

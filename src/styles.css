@@ -1,1 +1,66 @@
-/* You can add global styles to this file, and also import other style files */
+body {
+  padding-top: 70px; /* if navbar fixed; remove if not fixed */
+  font-family: Arial, sans-serif;
+}
+.card-title {
+  font-weight: 700;
+}
+
+
+/* -------- Navbar Enhancements -------- */
+.navbar-nav .nav-link {
+  font-size: 16px;
+  margin-right: 15px;
+}
+
+.navbar-nav .nav-link.active {
+  font-weight: 600;
+  color: #fff !important;
+  border-bottom: 2px solid #fff;
+}
+
+/* -------- Table Styling -------- */
+.custom-table thead {
+  background: #343a40;
+  color: #fff;
+}
+
+.custom-table tbody tr:hover {
+  background: #f1f5ff !important;
+}
+
+/* -------- Buttons -------- */
+.btn-primary,
+.btn-danger {
+  font-weight: 600;
+  border-radius: 4px;
+}
+
+.btn-primary {
+  background-color: #0d6efd;
+  border-color: #0d6efd;
+}
+
+.btn-danger {
+  background-color: #dc3545;
+  border-color: #dc3545;
+}
+
+.btn:hover {
+  opacity: 0.9;
+}
+
+/* Card shadow and spacing */
+.card {
+  border: none;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.08);
+}
+
+.card-body {
+  padding: 2rem;
+}
+
+.card-title {
+  font-size: 28px;
+  font-weight: bold;
+}

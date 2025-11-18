@@ -1,0 +1,104 @@
+/* Reuse modal styles similar to product modal */
+.popup { position: fixed; top:0; left:0; width:100%; height:100%; background:rgba(0,0,0,0.4); display:flex; align-items:center; justify-content:center; z-index:2000; }
+.popup-content { background:#fff; padding:20px 24px; border-radius:10px; width:360px; box-shadow:0 10px 30px rgba(0,0,0,0.2); }
+.form-group { margin-bottom:12px; }
+.modal-actions { display:flex; justify-content:flex-end; gap:10px; margin-top:10px; }
+
+
+/* Custom styles for the login prompt message */
+.login-prompt {
+    /* 1. Increase Size and Weight */
+    font-size: 1.8rem; /* Large font size */
+    font-weight: 600; /* Semi-bold */
+    color: black; /* Blue color (similar to Bootstrap primary) */
+    
+    /* 2. Positioning and Centering */
+    text-align: center; /* Center the text horizontally */
+    
+    /* 3. Give it vertical space and prominence */
+    padding: 50px 0; /* Add top and bottom padding */
+    margin-top: 50px; /* Push it down from the top bar */
+    
+    /* 4. Optional: Add a light background or subtle shadow for focus */
+    background-color: #f8f9fa; /* Very light gray background */
+    border-radius: 8px; /* Rounded corners */
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1); /* Subtle shadow */
+    
+    /* Ensure the text is visible */
+    width: 80%;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* Optional: Center the entire product container if needed */
+.container {
+    max-width: 1200px;
+    /* You might want to center the container itself if not using Angular's default centering */
+    /* margin-left: auto;
+    margin-right: auto; */
+}
+
+
+/* Custom styles for the Login/Logout buttons in the header */
+
+/* Target the container to add some breathing room */
+.header-buttons {
+    /* Assuming your buttons are wrapped in a div/container at the top right */
+    padding: 5px 0; 
+}
+
+/* Style the buttons for better visibility and hover effect */
+.btn-primary.btn-lg {
+    /* Optional: Slightly increase default size for extra prominence */
+    font-size: 1.1rem;
+    padding: 10px 20px;
+    
+    /* Add a subtle shadow to make it lift off the background */
+    box-shadow: 0 4px 6px rgba(39, 38, 38, 0.2); 
+    transition: all 0.2s ease-in-out; /* Smooth transition for hover effect */   
+   
+}
+
+/* Add a noticeable hover effect to attract the user */
+.btn-primary.btn-lg:hover {
+    transform: translateY(-2px); /* Lift the button slightly */
+    box-shadow: 0 6px 10px rgba(0, 0, 0, 0.3); /* Darker shadow on hover */
+}
+
+/* Style the Logout button (btn-light) to ensure it still stands out */
+.btn-light.btn-lg {
+    font-size: 1.1rem;
+    padding: 10px 20px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.15);
+    transition: all 0.2s ease-in-out;
+}
+
+.btn-light.btn-lg:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 5px 8px rgba(0, 0, 0, 0.2);
+}
+
+
+
+
+
+
+
+
+
+
+
+.custom-login-btn {
+  font-weight: 500;
+   width: 120px;  /* Increase this value as you like */
+  text-align: center;
+
+}
+
+/* Hover effect: white background, red text */
+.custom-login-btn:hover {
+  background-color: #ffffff !important;
+  color: #dc3545 !important; /* Bootstrap danger red */
+  border-color: #dc3545 !important;
+}
+
